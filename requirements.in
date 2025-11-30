@@ -1,0 +1,10 @@
+# requirements.in
+fastapi
+uvicorn[standard]
+pydantic-settings # Para manejar variables de entorno
+sqlalchemy
+python-dotenv
+alembic # Para migraciones de base de datos (¡buena práctica!)
+# Pruebas
+pytest
+httpx

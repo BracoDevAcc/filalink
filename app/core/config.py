@@ -10,4 +10,4 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env")
 
 #Creating an unique instance of Settings to use in all application
-Settings = Settings()
+settings = Settings()

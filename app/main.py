@@ -1,5 +1,7 @@
 from fastapi import FastAPI
-from .core.config import Settings
+from .core.config import settings
+from .db.database import engine, Base
+from .db import models # Import models to ensure they' registered
 
 #--- Initial Configuration ---
 # Adding the title and version is API documentation good practice (OpenAPI)
